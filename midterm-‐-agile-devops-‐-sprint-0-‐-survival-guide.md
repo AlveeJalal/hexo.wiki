@@ -13,7 +13,8 @@
 - User-focused presentation with relevant content, legible fonts, concise text paragraphs, terms with explanations, and graphics where appropriate to better deliver message
 
 
-_**Epic 1: Navigation:**_
+
+### _**Epic 1: Navigation:**_
 
 Create a static website that organizes and displays Markdown documentation files in a structured, user-navigable format.
 
