@@ -24,7 +24,7 @@ As a user, I want a home page that provides an overview of the site’s structur
 - Home page with site overview and index for main sections.
 - Links that lead to each major topic page, clearly marked and easy to navigate.
 
-**User Story 2: Header Navigation - **
+**User Story 2: Header Navigation -**
 As a user, I want the header to list all main topics for easy navigation to avoid scrolling.
 
 **Acceptance Criteria:**
