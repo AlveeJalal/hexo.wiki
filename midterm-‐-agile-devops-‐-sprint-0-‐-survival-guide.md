@@ -18,6 +18,8 @@
 
 Create a static website that organizes and displays Markdown documentation files in a structured, user-navigable format.
 
+**Acceptance Criteria:**
+- Have the basics of a site, such as a title, headers, and links to various sections/pages 
 
 ### _**User Stories:**_
 
