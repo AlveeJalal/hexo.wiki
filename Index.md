@@ -1,48 +1,48 @@
-Persona:
+**Persona:**
 
 - Gabe is a student at NJIT majoring in Information Technology. He wants to be a web developer and is taking a class on full stack web development. He was tasked in containerizing his applications and deploying them for a project in his class. However, he isn’t familiar with these concepts. He is looking for a guide to help him understand these concepts so he can successfully containerize, develop, and deploy his project.
 
 
-Initiative
+**Initiative**
 - We need to have an online guide on containerization, development, and deployment of software applications for novices.
 
-Acceptance Criteria:
+**Acceptance Criteria:**
 - An organized website with text on various topics of containerization, development, and deployment of software applications for novices
 - Links leading to various sections/pages dedicated to specific topics, utilizing boldness, underlining, italicization, and more to convey information
 - User-focused presentation with relevant content, legible fonts, concise text paragraphs, terms with explanations, and graphics where appropriate to better deliver message
 
 
-Epic 1: Navigation
+**Epic 1: Navigation**
 Create a static website that organizes and displays Markdown documentation files in a structured, user-navigable format.
 
-User Stories:
+**User Stories:**
 
 User Story 1: Site Layout & Homepage
 As a user, I want a home page that provides an overview of the site’s structure and available documentation.
 
-Acceptance Criteria:
+**Acceptance Criteria:**
 - Home page with site overview and index for main sections.
 - Links that lead to each major topic page, clearly marked and easy to navigate.
 
-User Story 2: Header Navigation
+**User Story 2: Header Navigation**
 As a user, I want the header to list all main topics for easy navigation to avoid scrolling.
 
-Acceptance Criteria:
+**Acceptance Criteria:**
 - Navigation bar displays important sections, like "Home," "Archives," and "Documentation."
 - Consistent visibility of the navigation bar across all pages.
 
-User Story 3: Browser Tab Title
+**User Story 3: Browser Tab Title**
 As a user, I want the browser tab title to reflect the name of the page I am currently viewing, so I can easily identify open pages.
 
 
-Acceptance Criteria
+**Acceptance Criteria**
 - The browser tab title dynamically updates to display the title of the current page.
 - Each page's title is descriptive and accurately reflects the content.
 
 
 
 
-Epic 2: Content & Presentation
+**Epic 2: Content & Presentation**
 
 Within the static website, present relevant content in containerization for a student with various subtopics in an organized manner with appropriate formatting as an ultimate guide.
 
