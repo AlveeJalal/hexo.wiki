@@ -1,4 +1,4 @@
-_**Persona:**_
+### _**Persona:**_
 
 - Gabe is a student at NJIT majoring in Information Technology. He wants to be a web developer and is taking a class on full stack web development. He was tasked in containerizing his applications and deploying them for a project in his class. However, he isn’t familiar with these concepts. He is looking for a guide to help him understand these concepts so he can successfully containerize, develop, and deploy his project.
 
