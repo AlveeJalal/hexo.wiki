@@ -19,7 +19,7 @@
 Create a static website that organizes and displays Markdown documentation files in a structured, user-navigable format.
 
 **Acceptance Criteria:**
-- Have the basics of a site, such as a title, headers, and links to various sections/pages 
+- Have the basics of a site, such as a title, headers, and links to various sections/pages for navigation
 
 ### _**User Stories:**_
 
@@ -51,6 +51,10 @@ As a user, I want the browser tab title to reflect the name of the page I am cur
 ## _**Epic 2: Content & Presentation**_
 
 Within the static website, present relevant content in containerization for a student with various subtopics in an organized manner with appropriate formatting as an ultimate guide.
+
+**Acceptance Criteria:**
+- Have various headers and pages representing diverse topics. 
+- Utilize various formatting such as images, lists, and fonts. 
 
 ### **_User Stories:_**
 
