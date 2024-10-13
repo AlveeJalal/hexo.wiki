@@ -4,7 +4,7 @@
 
 
 
-_**Initiative:**_
+### _**Initiative:**_
 - We need to have an online guide on containerization, development, and deployment of software applications for novices.
 
 **Acceptance Criteria:**
