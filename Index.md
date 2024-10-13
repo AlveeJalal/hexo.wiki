@@ -1,9 +1,9 @@
-**Persona:**
+_**Persona:**_
 
 - Gabe is a student at NJIT majoring in Information Technology. He wants to be a web developer and is taking a class on full stack web development. He was tasked in containerizing his applications and deploying them for a project in his class. However, he isn’t familiar with these concepts. He is looking for a guide to help him understand these concepts so he can successfully containerize, develop, and deploy his project.
 
 
-**Initiative**
+_**Initiative**_
 - We need to have an online guide on containerization, development, and deployment of software applications for novices.
 
 **Acceptance Criteria:**
@@ -12,12 +12,12 @@
 - User-focused presentation with relevant content, legible fonts, concise text paragraphs, terms with explanations, and graphics where appropriate to better deliver message
 
 
-**Epic 1: Navigation**
+_**Epic 1: Navigation**_
 Create a static website that organizes and displays Markdown documentation files in a structured, user-navigable format.
 
-**User Stories:**
+_**User Stories:**_
 
-User Story 1: Site Layout & Homepage
+**User Story 1:** Site Layout & Homepage
 As a user, I want a home page that provides an overview of the site’s structure and available documentation.
 
 **Acceptance Criteria:**
@@ -42,13 +42,13 @@ As a user, I want the browser tab title to reflect the name of the page I am cur
 
 
 
-**Epic 2: Content & Presentation**
+_**Epic 2: Content & Presentation**_
 
 Within the static website, present relevant content in containerization for a student with various subtopics in an organized manner with appropriate formatting as an ultimate guide.
 
-User Stories:
+**_User Stories:_**
 
-User Story 1 - Various Text Content Formatting Structures
+******User Story 1 -** Various Text Content Formatting Structures****
 As a user, I want the text content to be displayed in various structures depending on the context so that I can easily interpret the content.
 
 Acceptance Criteria
