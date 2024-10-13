@@ -46,7 +46,7 @@ As a user, I want the browser tab title to reflect the name of the page I am cur
 
 
 
-_**Epic 2: Content & Presentation**_
+### _**Epic 2: Content & Presentation**_
 
 Within the static website, present relevant content in containerization for a student with various subtopics in an organized manner with appropriate formatting as an ultimate guide.
 
@@ -55,13 +55,13 @@ Within the static website, present relevant content in containerization for a st
 ******User Story 1 -** Various Text Content Formatting Structures****
 As a user, I want the text content to be displayed in various structures depending on the context so that I can easily interpret the content.
 
-Acceptance Criteria:
+**Acceptance Criteria:**
 
 - Instead of large paragraph blocks, have some bullet points and numbered lists to convey messages.
 
 - Different sections should be labeled with various fonts, bold, or underlined text to make clear the division of content
 
-User Story 2 - Graphics
+**User Story 2 - Graphics**
 
 As a user, I want to see visual representations of some of the content that supplements or replaces text so that I can better understand what I am learning.
 
@@ -69,7 +69,7 @@ As a user, I want to see visual representations of some of the content that supp
 
 - There should be images on some pages that relate to the content and those images should have alternate descriptions to define the images
 
-User Story 3 - Topic variety
+**User Story 3 - Topic variety**
 
 As a user, I want to see a variety of topics talked about in the survival guide so that I can stay engaged in the website and learn as much as possible
 
